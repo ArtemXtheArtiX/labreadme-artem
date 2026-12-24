@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\LabReadMe_ArtemSh\LabReadMe_ArtemSh\bin\Debug\LabReadMe_ArtemSh.exe.config
+C:\Users\User\source\repos\LabReadMe_ArtemSh\LabReadMe_ArtemSh\bin\Debug\LabReadMe_ArtemSh.exe
+C:\Users\User\source\repos\LabReadMe_ArtemSh\LabReadMe_ArtemSh\bin\Debug\LabReadMe_ArtemSh.pdb
+C:\Users\User\source\repos\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.exe
+C:\Users\User\source\repos\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.pdb
+C:\Users\User\Desktop\LabReadMe_ArtemSh\LabReadMe_ArtemSh\bin\Debug\LabReadMe_ArtemSh.exe.config
+C:\Users\User\Desktop\LabReadMe_ArtemSh\LabReadMe_ArtemSh\bin\Debug\LabReadMe_ArtemSh.exe
+C:\Users\User\Desktop\LabReadMe_ArtemSh\LabReadMe_ArtemSh\bin\Debug\LabReadMe_ArtemSh.pdb
+C:\Users\User\Desktop\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.exe
+C:\Users\User\Desktop\LabReadMe_ArtemSh\LabReadMe_ArtemSh\obj\Debug\LabReadMe_ArtemSh.pdb
